@@ -3525,5 +3525,28 @@
         },
         "agent_signature": "AI_AUDITOR_AGENT_v1.0",
         "hash": "06d06620f961ed9823af180356c6c06e66829c8b3c820c639d8da9c558e51695"
+    },
+    {
+        "index": 154,
+        "timestamp": "2026-12-29T05:13:50.672550",
+        "previous_hash": "06d06620f961ed9823af180356c6c06e66829c8b3c820c639d8da9c558e51695",
+        "data": {
+            "telemetry": {
+                "sample_id": "ALS-ENV-2026-004",
+                "client": "Apex Mining Corp",
+                "site": "Hunter Valley Water Catchment",
+                "test_parameter": "Arsenic (As)",
+                "measured_value_mg_L": 0.008,
+                "cooler_transit_temp_c": 3.4,
+                "timestamp": "2026-12-29T05:13:50.671467"
+            },
+            "agent_audit": {
+                "status": "COMPLIANT_PASSED",
+                "escrow_action": "RELEASE_FUNDS_TO_ALS",
+                "notes": "Sample ALS-ENV-2026-004 passed all physical custody and informational assay limits."
+            }
+        },
+        "agent_signature": "AI_AUDITOR_AGENT_v1.0",
+        "hash": "a3b895940ffcaa8270c4d69f5576e9b866e10f578ab8bc785bcaac5d1cbfe9c2"
     }
 ]
